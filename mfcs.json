@@ -1,0 +1,72 @@
+[
+  {
+    "name": "MFC_10SLPM_Air",
+    "full_scale_slpm": 10.0,
+    "rated_gas": "Air",
+    "spec_p_in_bar": 2.0,
+    "spec_p_out_bar": 1.0
+  },
+  {
+    "name": "MFC_1760974877",
+    "full_scale_slpm": 10.0,
+    "rated_gas": "Air",
+    "spec_p_in_bar": 2.0,
+    "spec_p_out_bar": 1.0
+  },
+  {
+    "name": "796A_1,0_m3/hr",
+    "full_scale_slpm": 1.0,
+    "rated_gas": "Air",
+    "spec_p_in_bar": 5.0,
+    "spec_p_out_bar": 1.0
+  },
+  {
+    "name": "Alicat",
+    "full_scale_slpm": 20.0,
+    "rated_gas": "Air",
+    "spec_p_in_bar": 1.0,
+    "spec_p_out_bar": 1.0
+  },
+  {
+    "name": "414A_9m3n/hr",
+    "full_scale_slpm": 9.0,
+    "rated_gas": "Air",
+    "spec_p_in_bar": 3.0,
+    "spec_p_out_bar": 1.0
+  },
+  {
+    "name": "468A",
+    "full_scale_slpm": 2.8,
+    "rated_gas": "Air",
+    "spec_p_in_bar": 3.0,
+    "spec_p_out_bar": 0.0
+  },
+  {
+    "name": "724A 30 m3/hr pid tuning",
+    "full_scale_slpm": 30.0,
+    "rated_gas": "Air",
+    "spec_p_in_bar": 3.0,
+    "spec_p_out_bar": 1.0
+  },
+  {
+    "name": "AUTO_Tune_test",
+    "full_scale_slpm": 30.0,
+    "rated_gas": "Air",
+    "spec_p_in_bar": 3.0,
+    "spec_p_out_bar": 0.0
+  },
+  {
+    "name": "414A MFC CAl and Tuning",
+    "full_scale_slpm": 10.0,
+    "rated_gas": "Air",
+    "spec_p_in_bar": 2.0,
+    "spec_p_out_bar": 1.0
+  },
+  {
+    "name": "599B",
+    "full_scale_slpm": 6.0,
+    "rated_gas": "Air",
+    "spec_p_in_bar": 3.0,
+    "spec_p_out_bar": 0.0
+  }
+]

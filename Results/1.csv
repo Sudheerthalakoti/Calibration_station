@@ -1,0 +1,3 @@
+timestamp,mfc_inlet_bar,mfc_selected,working_fluid,setpoint_pending_percent,setpoint_applied_percent,pressure_bar,temperature_C,alicat_slpm,mfc_flow_slpm,dpdt_bar_per_s
+2025-10-13 15:20:11,0.00,MFC_10SLPM_Air,Air,10,10,1.040 bar,27.07 °C,9.260 SLPM,1.558 SLPM,-0.0526
+2025-10-13 15:20:17,0.00,MFC_10SLPM_Air,Air,10,10,1.114 bar,21.59 °C,8.030 SLPM,2.276 SLPM,0.0581
